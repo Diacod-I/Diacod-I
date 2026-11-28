@@ -49,3 +49,4 @@
 - 2026-11-25 · day 47 · starving · Under the rock. Do not disturb.
 - 2026-11-26 · day 48 · starving · Under the rock. Do not disturb.
 - 2026-11-27 · day 49 · starving · Under the rock. Do not disturb.
+- 2026-11-28 · day 50 · starving · Under the rock. Do not disturb.
